@@ -2448,30 +2448,6 @@
 			)
 		)
 	)
-	(global_label "VBUS"
-		(shape input)
-		(at 95.25 69.85 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bf3e7c07-d8bd-41d8-8ee6-f26ed9a1a80a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.1338 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "USB_D-"
 		(shape input)
 		(at 96.52 80.01 0)
@@ -2485,6 +2461,30 @@
 		(uuid "e615111e-329d-4352-a514-d596cc87864a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 107.1252 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "5V_USB"
+		(shape input)
+		(at 95.25 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ebc6e4e9-9240-430c-8f5b-077cef17e4a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.3109 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2789,7 +2789,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 70.8152 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3028,7 +3028,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 83.5152 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3266,7 +3266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 111.4552 85.09 0)
 			(hide yes)
 			(show_name no)
