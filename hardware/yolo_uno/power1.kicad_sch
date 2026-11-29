@@ -732,6 +732,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Polyfuse"
 			(pin_numbers
 				(hide yes)
@@ -3468,6 +3669,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 116.84) (xy 54.61 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3274bddf-d39c-46b0-81c5-83ee58a6de1e")
+	)
+	(wire
+		(pts
 			(xy 163.83 40.64) (xy 161.29 40.64)
 		)
 		(stroke
@@ -3768,6 +3979,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 116.84) (xy 67.31 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8882e4ea-5187-48ae-b385-69695161e663")
+	)
+	(wire
+		(pts
 			(xy 185.42 74.93) (xy 185.42 69.85)
 		)
 		(stroke
@@ -3998,6 +4219,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 116.84) (xy 67.31 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9856d33-75ef-406a-be4c-f39460a8e4a6")
+	)
+	(wire
+		(pts
 			(xy 120.65 43.18) (xy 130.81 43.18)
 		)
 		(stroke
@@ -4078,6 +4309,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 114.3) (xy 38.1 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8cd6f8d-8486-433b-ab6d-2e7eb29e1656")
+	)
+	(wire
+		(pts
 			(xy 113.03 69.85) (xy 113.03 74.93)
 		)
 		(stroke
@@ -4085,6 +4326,16 @@
 			(type default)
 		)
 		(uuid "c94e4ed1-886c-4d18-915b-e152231568b8")
+	)
+	(wire
+		(pts
+			(xy 38.1 116.84) (xy 41.91 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca5dde67-c3af-4c71-899f-dab3555e4d54")
 	)
 	(wire
 		(pts
@@ -4912,7 +5163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31b4ec3a-1446-4601-ac5b-3726558abdd5")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR059"
 			(at 60.96 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4972,7 +5223,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR058")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -5170,7 +5421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41c8e154-c5b6-4b23-84e4-513b7fd506ba")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR061"
 			(at 113.03 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5230,7 +5481,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR059")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -5247,7 +5498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "482edc4c-b189-4d9f-bc63-2a63729779f1")
-		(property "Reference" "R12"
+		(property "Reference" "R13"
 			(at 185.166 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5309,7 +5560,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "R12")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -5485,7 +5736,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "57b1c72e-1be8-4eb8-b795-02a87a0859bd")
-		(property "Reference" "R11"
+		(property "Reference" "R12"
 			(at 68.58 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5549,7 +5800,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "R11")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5639,6 +5890,97 @@
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 58.42 116.84 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "616f1086-60cc-47cc-9816-633dc6e80c23")
+		(property "Reference" "D5"
+			(at 60.0075 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 60.0075 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 58.42 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 58.42 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 58.42 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1f418e1-f56e-4a0e-94bc-3c1190517d0d")
+		)
+		(pin "2"
+			(uuid "a4049590-0a0e-4090-80ff-f0d0694b6c8e")
+		)
+		(instances
+			(project "yolo_uno"
+				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -5896,6 +6238,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 67.31 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7cf13e47-a2ac-40e4-a8d8-b7db7d4e910b")
+		(property "Reference" "#PWR060"
+			(at 67.31 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 67.31 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 67.31 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58c52546-ffc1-41c8-9f68-67a2d68187ba")
+		)
+		(instances
+			(project "yolo_uno"
+				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 218.44 52.07 90)
 		(unit 1)
@@ -5907,7 +6327,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e323e29-9edb-4fab-b980-ed56b249305f")
-		(property "Reference" "R14"
+		(property "Reference" "R15"
 			(at 218.44 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5969,7 +6389,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "R14")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -6076,7 +6496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f706db0-f51d-4e89-8999-4cff7b132b4f")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR064"
 			(at 171.45 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6136,7 +6556,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR062")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -6154,7 +6574,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82c98eb7-2a3f-46f2-b5cd-2580d759f0ae")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR058"
 			(at 58.42 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6214,13 +6634,91 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR057")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
 			(project "power1"
 				(path "/eaf3becd-95f4-463d-8e9e-3065432e3376"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 38.1 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e0b239e-e693-42d7-8384-524378ae24b0")
+		(property "Reference" "#PWR056"
+			(at 38.1 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 38.1 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 38.1 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09ca6e08-810a-487e-b754-766cdfd59141")
+		)
+		(instances
+			(project "yolo_uno"
+				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -6316,7 +6814,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "961835ed-5a26-4467-b7c6-bc799af68db6")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR057"
 			(at 46.99 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6376,7 +6874,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR056")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -6482,7 +6980,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9716aee4-354f-4f18-8747-7f3561d8d7a4")
-		(property "Reference" "R13"
+		(property "Reference" "R14"
 			(at 200.66 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6544,7 +7042,86 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "R13")
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 45.72 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1f073ab-7aac-484f-b383-77497a63ab3f")
+		(property "Reference" "R11"
+			(at 45.72 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 45.974 117.094 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 45.72 118.618 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 45.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b4d7789d-8f89-425b-a77c-3f09e326ee44")
+		)
+		(pin "1"
+			(uuid "b2bdc9b2-0d0b-4e82-8401-da69c9f7970b")
+		)
+		(instances
+			(project "yolo_uno"
+				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -7240,7 +7817,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1e466b3-e5e9-4ade-8a22-6826a1dfe441")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR066"
 			(at 232.41 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7300,7 +7877,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR064")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -7480,7 +8057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df2d2e16-1957-48a7-8f1f-aed27e584a46")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR062"
 			(at 123.19 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -7540,7 +8117,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR060")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -7557,7 +8134,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8f56ef9-269a-4325-ab05-1e673c062e4e")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR065"
 			(at 185.42 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7617,7 +8194,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR063")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -7635,7 +8212,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9c2bddb-173a-4965-ba1e-ae8972d51085")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR063"
 			(at 130.81 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7695,7 +8272,7 @@
 		(instances
 			(project "yolo_uno"
 				(path "/0428c6fb-f6b4-4caf-86cc-ec5b99cc8371/c09ed891-591c-4705-b87e-484e53b935bc"
-					(reference "#PWR061")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
