@@ -4,4 +4,5 @@
 	(lib (name "LM66200DRLR") (type "KiCad") (uri "${KIPRJMOD}/../../libs/LM66200DRLR.pretty") (options "") (descr ""))
 	(lib (name "MP1584EN") (type "KiCad") (uri "${KIPRJMOD}/../../libs/MP1584EN.pretty") (options "") (descr ""))
 	(lib (name "SMBJ16A") (type "KiCad") (uri "${KIPRJMOD}/../../libs/SMBJ16A.pretty") (options "") (descr ""))
+	(lib (name "ASPI-0603LR-6R8M-T15") (type "KiCad") (uri "${KIPRJMOD}/../../libs/ASPI-0603LR-6R8M-T15.pretty") (options "") (descr ""))
 )
