@@ -7322,7 +7322,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 264.16 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7808,7 +7808,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 222.25 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7895,7 +7895,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 180.34 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8321,7 +8321,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 222.25 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9279,7 +9279,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 180.34 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10321,7 +10321,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 222.25 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10408,7 +10408,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 222.25 127 0)
 			(hide yes)
 			(show_name no)
@@ -11052,7 +11052,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 264.16 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11216,7 +11216,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 264.16 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -11882,7 +11882,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
@@ -12047,7 +12047,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 180.34 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12389,7 +12389,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lib_ver1_footprint:Grove_4pin_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 180.34 127 0)
 			(hide yes)
 			(show_name no)
