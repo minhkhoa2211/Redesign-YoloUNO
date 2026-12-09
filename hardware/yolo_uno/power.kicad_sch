@@ -2424,7 +2424,7 @@
 		)
 		(uuid "b6990846-702a-4311-b0e4-78a222c9c3d3")
 	)
-	(global_label "VBUS"
+	(global_label "5V_USB"
 		(shape input)
 		(at 96.52 30.48 0)
 		(fields_autoplaced yes)
