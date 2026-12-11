@@ -7248,7 +7248,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 233.3752 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7492,7 +7492,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uf"
+		(property "Value" "47uf"
 			(at 88.9 33.2739 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8312,7 +8312,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 223.2152 38.1 0)
 			(hide yes)
 			(show_name no)
